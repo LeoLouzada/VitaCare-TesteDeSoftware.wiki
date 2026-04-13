@@ -2,8 +2,6 @@
 
 As histórias de usuário descrevem as necessidades do **cuidador** — familiar ou profissional responsável pelo acompanhamento da saúde do idoso — sob a perspectiva de quem usa o sistema no dia a dia.
 
----
-
 ## Módulo: Medicamentos
 
 **HU01 — Cadastrar medicamento**
@@ -23,8 +21,6 @@ As histórias de usuário descrevem as necessidades do **cuidador** — familiar
 
 **HU06 — Registrar observações sobre o medicamento**
 > Como cuidador, quero registrar observações livres sobre um medicamento, para que eu possa anotar instruções específicas do médico, como restrições ou cuidados especiais na administração.
-
----
 
 ## Módulo: Consultas Médicas
 
