@@ -14,9 +14,3 @@ Os objetivos específicos do **VitaCare** detalham as capacidades que o sistema 
 - Permitir o acompanhamento do ciclo de vida de uma consulta por meio de status (Agendada, Realizada, Cancelada).
 - Permitir a filtragem de consultas por status para facilitar o acompanhamento das consultas pendentes, já realizadas ou canceladas.
 - Permitir a consulta, edição e exclusão de consultas cadastradas.
-
-## Qualidade e Confiabilidade
-
-- Garantir a persistência dos dados entre sessões de uso, evitando perda de informações ao reiniciar o sistema.
-- Validar os dados inseridos pelo usuário, impedindo o cadastro de registros incompletos ou inválidos.
-- Fornecer mensagens de erro claras e compreensíveis quando uma operação não puder ser concluída.
