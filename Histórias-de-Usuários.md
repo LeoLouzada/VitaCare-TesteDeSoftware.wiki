@@ -1,6 +1,6 @@
 # Histórias de Usuário
 
-As histórias de usuário descrevem as necessidades do **cuidador** — familiar ou profissional responsável pelo acompanhamento da saúde do idoso — sob a perspectiva de quem usa o sistema no dia a dia.
+As histórias de usuário descrevem as necessidades do **cuidador**, familiar ou profissional responsável pelo acompanhamento da saúde do idoso, sob a perspectiva de quem usa o sistema no dia a dia.
 
 ## Módulo: Medicamentos
 
