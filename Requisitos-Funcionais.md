@@ -2,11 +2,7 @@
 
 Os requisitos estão ordenados por **prioridade** (Alta → Média → Baixa). Cada requisito é escrito com ênfase no comportamento esperado do sistema.
 
----
-
 ## Prioridade Alta
-
----
 
 ### RF01 — Cadastrar medicamento
 
@@ -42,9 +38,6 @@ Feature: Cadastro de medicamento
     Then o sistema deve exibir a mensagem de erro "Nome é obrigatório"
     And o medicamento não deve ser salvo
 ```
-
----
-
 ### RF02 — Listar medicamentos
 
 | Campo | Descrição |
@@ -74,9 +67,6 @@ Feature: Listagem de medicamentos
     Then o sistema deve exibir a mensagem "Nenhum remédio cadastrado ainda"
     And deve exibir um botão para cadastrar o primeiro remédio
 ```
-
----
-
 ### RF03 — Cadastrar consulta médica
 
 | Campo | Descrição |
@@ -110,9 +100,6 @@ Feature: Cadastro de consulta médica
     Then o sistema deve exibir a mensagem de erro "Obrigatório"
     And a consulta não deve ser salva
 ```
-
----
-
 ### RF04 — Listar consultas médicas
 
 | Campo | Descrição |
@@ -143,9 +130,6 @@ Feature: Listagem de consultas médicas
     And o status "Realizada" deve ser exibido com badge verde
     And o status "Cancelada" deve ser exibido com badge vermelho
 ```
-
----
-
 ### RF05 — Editar medicamento
 
 | Campo | Descrição |
@@ -172,9 +156,6 @@ Feature: Edição de medicamento
     Then o sistema deve exibir a mensagem "Remédio atualizado!"
     And a dosagem exibida na lista deve ser "100mg"
 ```
-
----
-
 ### RF06 — Editar consulta médica
 
 | Campo | Descrição |
@@ -202,12 +183,7 @@ Feature: Edição de consulta médica
     And o status na lista deve ser "Realizada"
     And as anotações devem estar salvas
 ```
-
----
-
 ## Prioridade Média
-
----
 
 ### RF07 — Excluir medicamento
 
@@ -240,9 +216,6 @@ Feature: Exclusão de medicamento
     And cancela a confirmação
     Then o medicamento "Atenolol" deve continuar na lista
 ```
-
----
-
 ### RF08 — Excluir consulta médica
 
 | Campo | Descrição |
@@ -268,9 +241,6 @@ Feature: Exclusão de consulta médica
     Then o sistema deve exibir a mensagem "Consulta excluída!"
     And a consulta não deve mais aparecer na lista
 ```
-
----
-
 ### RF09 — Filtrar consultas por status
 
 | Campo | Descrição |
@@ -299,12 +269,7 @@ Feature: Filtro de consultas por status
     When o cuidador seleciona o filtro "Todas"
     Then todas as consultas devem ser exibidas independentemente do status
 ```
-
----
-
 ## Prioridade Baixa
-
----
 
 ### RF10 — Buscar medicamento por nome
 
@@ -338,9 +303,6 @@ Feature: Busca de medicamento por nome
     When ele clica no botão de limpar busca
     Then todos os medicamentos devem ser exibidos novamente
 ```
-
----
-
 ### RF11 — Exibir mensagens de feedback ao usuário
 
 | Campo | Descrição |
