@@ -2,8 +2,6 @@
 
 As regras de negócio descrevem as premissas, restrições e condições que regem o cuidado com a saúde do idoso e que o sistema deve respeitar.
 
----
-
 ## Medicamentos
 
 **RN01 — Todo medicamento deve estar associado a uma posologia completa**
@@ -17,8 +15,6 @@ O cuidador ou familiar pode precisar registrar instruções específicas do méd
 
 **RN04 — Um medicamento excluído não pode ser recuperado**
 A exclusão de um medicamento representa a descontinuação do uso pelo idoso. Uma vez excluído, o registro não pode ser recuperado automaticamente pelo sistema, exigindo novo cadastro se necessário.
-
----
 
 ## Consultas Médicas
 
@@ -36,8 +32,6 @@ O cancelamento de uma consulta é diferente de sua exclusão. Uma consulta cance
 
 **RN09 — A data da consulta é obrigatória**
 O registro da data é essencial para ordenar o histórico clínico do idoso e para a identificação de consultas futuras. Não é permitido cadastrar uma consulta sem informar a data.
-
----
 
 ## Geral
 
