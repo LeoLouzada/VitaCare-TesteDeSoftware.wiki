@@ -5,7 +5,7 @@ As histórias de usuário descrevem as necessidades do **cuidador** — familiar
 ## Módulo: Medicamentos
 
 **HU01 — Cadastrar medicamento**
-> Como cuidador, quero cadastrar os medicamentos do idoso com nome, dosagem, horário e frequência, para que eu tenha um registro organizado de todos os remédios em uso.
+Como cuidador, quero cadastrar os medicamentos do idoso com nome, dosagem, horário e frequência, para que eu tenha um registro organizado de todos os remédios em uso.
 
 **HU02 — Listar medicamentos**
 > Como cuidador, quero visualizar a lista completa dos medicamentos cadastrados, para que eu possa consultar rapidamente quais remédios o idoso está tomando.
