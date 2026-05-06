@@ -14,7 +14,7 @@ Antes de executar qualquer teste, certifique-se de que:
 - O navegador tem o **DevTools** acessível (`F12`)
 ---
  
-## CT01 — Validação de campos obrigatórios no cadastro de medicamento
+## CT01 — Validação de campos obrigatórios no cadastro de medicamento - *Leonardo Louzada*
  
 **Modo de falha controlado:** MF01 | **Ferramentas:** Navegador + Postman
  
@@ -50,7 +50,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT02 — Validação de formato da dosagem
+## CT02 — Validação de formato da dosagem - *Leonardo Louzada*
  
 **Modo de falha controlado:** MF02 | **Ferramentas:** Navegador + Postman
  
@@ -81,7 +81,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT03 — Truncamento de observações com feedback
+## CT03 — Truncamento de observações com feedback - *Leonardo Louzada*
  
 **Modo de falha controlado:** MF03 | **Ferramentas:** Navegador
  
@@ -96,7 +96,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT04 — Listagem de medicamentos com registros no banco
+## CT04 — Listagem de medicamentos com registros no banco - *Leonardo Louzada*
  
 **Modo de falha controlado:** MF04 | **Ferramentas:** Navegador + DevTools
  
@@ -120,7 +120,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT05 — Lista atualizada após cadastro ou edição
+## CT05 — Lista atualizada após cadastro ou edição - *Leonardo Louzada*
  
 **Modo de falha controlado:** MF05 | **Ferramentas:** Navegador
  
@@ -136,7 +136,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT06 — Validação de data no passado para consultas
+## CT06 — Validação de data no passado para consultas - *Mario Eduardo*
  
 **Modo de falha controlado:** MF06 | **Ferramentas:** Navegador
  
@@ -150,7 +150,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT07 — Status padrão "Agendada" em nova consulta
+## CT07 — Status padrão "Agendada" em nova consulta - *Mario Eduardo*
  
 **Modo de falha controlado:** MF07 | **Ferramentas:** Navegador + Postman
  
@@ -177,7 +177,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT08 — Formato de data enviado ao backend
+## CT08 — Formato de data enviado ao backend - *Mario Eduardo*
  
 **Modo de falha controlado:** MF08 | **Ferramentas:** Navegador + DevTools
  
@@ -193,7 +193,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT09 — Cores dos badges de status
+## CT09 — Cores dos badges de status - *Mario Eduardo*
  
 **Modo de falha controlado:** MF09 | **Ferramentas:** Navegador + DevTools
  
@@ -210,7 +210,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT10 — Truncamento de anotações longas na tabela
+## CT10 — Truncamento de anotações longas na tabela - *Mario Eduardo*
  
 **Modo de falha controlado:** MF10 | **Ferramentas:** Navegador
  
@@ -225,7 +225,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT11 — Formulário de edição preenchido com dados atuais
+## CT11 — Formulário de edição preenchido com dados atuais - *Yves Wallace*
  
 **Modo de falha controlado:** MF11 | **Ferramentas:** Navegador
  
@@ -241,7 +241,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT12 — Persistência da edição no banco
+## CT12 — Persistência da edição no banco - *Yves Wallace*
  
 **Modo de falha controlado:** MF12 | **Ferramentas:** Navegador + DevTools
  
@@ -255,7 +255,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT13 — Status atualizado imediatamente após edição de consulta
+## CT13 — Status atualizado imediatamente após edição de consulta - *Yves Wallace*
  
 **Modo de falha controlado:** MF13 | **Ferramentas:** Navegador
  
@@ -269,7 +269,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT14 — Validação de data inválida na edição de consulta
+## CT14 — Validação de data inválida na edição de consulta - *Yves Wallace*
  
 **Modo de falha controlado:** MF14 | **Ferramentas:** Navegador + Postman
  
@@ -298,7 +298,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT15 — Confirmação antes de excluir medicamento
+## CT15 — Confirmação antes de excluir medicamento - *Yves Wallace*
  
 **Modo de falha controlado:** MF15 | **Ferramentas:** Navegador
  
@@ -314,7 +314,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT16 — Mensagem correta ao falhar exclusão
+## CT16 — Mensagem correta ao falhar exclusão - *Rafael Chagas*
  
 **Modo de falha controlado:** MF16 | **Ferramentas:** Navegador + Terminal
  
@@ -327,7 +327,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT17 — Exclusão da consulta correta por ID
+## CT17 — Exclusão da consulta correta por ID - *Rafael Chagas*
  
 **Modo de falha controlado:** MF17 | **Ferramentas:** Navegador + DevTools
  
@@ -342,7 +342,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT18 — Filtro de status envia valor correto ao backend
+## CT18 — Filtro de status envia valor correto ao backend - *Rafael Chagas*
  
 **Modo de falha controlado:** MF18 | **Ferramentas:** Navegador + DevTools
  
@@ -358,7 +358,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT19 — Filtro "Todas" remove restrição de status
+## CT19 — Filtro "Todas" remove restrição de status - *Rafael Chagas*
  
 **Modo de falha controlado:** MF19 | **Ferramentas:** Navegador + DevTools
  
@@ -372,7 +372,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT20 — Busca de medicamento por nome
+## CT20 — Busca de medicamento por nome - *Rafael Chagas*
  
 **Modo de falha controlado:** MF20 | **Ferramentas:** Navegador
  
@@ -390,7 +390,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT21 — Restauração da lista ao limpar busca
+## CT21 — Restauração da lista ao limpar busca - *Kaua Evaristo*
  
 **Modo de falha controlado:** MF21 | **Ferramentas:** Navegador
  
@@ -404,7 +404,7 @@ Antes de executar qualquer teste, certifique-se de que:
  
 ---
  
-## CT22 — Mensagem de sucesso após operações CRUD
+## CT22 — Mensagem de sucesso após operações CRUD - *Kaua Evaristo*
  
 **Modo de falha controlado:** MF22 | **Ferramentas:** Navegador
  
@@ -428,7 +428,7 @@ Para cada operação:
  
 ---
  
-## CT23 — Mensagem descritiva em falha de operação
+## CT23 — Mensagem descritiva em falha de operação - *Kaua Evaristo*
  
 **Modo de falha controlado:** MF23 | **Ferramentas:** Navegador + Terminal
  
@@ -444,7 +444,7 @@ Para cada operação:
  
 ---
  
-## CT24 — Dados persistem após reinicialização
+## CT24 — Dados persistem após reinicialização - *Kaua Evaristo*
  
 **Modo de falha controlado:** MF24 | **Ferramentas:** Navegador + Terminal
  
@@ -465,7 +465,7 @@ Para cada operação:
  
 ---
  
-## CT25 — API retorna 400 para payloads inválidos, nunca 500
+## CT25 — API retorna 400 para payloads inválidos, nunca 500 - *Kaua Evaristo*
  
 **Modo de falha controlado:** MF25 | **Ferramentas:** Postman
  
