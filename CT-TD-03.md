@@ -6,7 +6,7 @@
 | **Técnica** | Tabela de Decisão |
 | **Teste referenciado** | T8, T9, T10 |
 | **Requisito / MF** | R3 |
-| **Responsável** | Yves Wallace |
+| **Responsável** | Mario Eduardo |
 | **Estado** | A |
 
 ## Objetivo
