@@ -6,7 +6,7 @@
 | **Técnica** | Partição de Equivalência |
 | **Teste referenciado** | T7 — Exibição de estado vazio na listagem |
 | **Requisito / MF** | R2 |
-| **Responsável** | Mario Eduardo |
+| **Responsável** | Kaua Evarsito |
 | **Estado** | A |
 
 ## Objetivo
