@@ -6,7 +6,7 @@
 | **Técnica** | Partição de Equivalência |
 | **Teste referenciado** | T24 / TF20 |
 | **Requisito / MF** | R10 / F20 |
-| **Responsável** | Yves Wallace |
+| **Responsável** | Rafael Chagas |
 | **Estado** | A |
 
 ## Objetivo
