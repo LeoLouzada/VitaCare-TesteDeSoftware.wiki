@@ -6,7 +6,7 @@
 | **Técnica** | Tabela de Decisão |
 | **Teste referenciado** | T1, T2, T3, T4 |
 | **Requisito / MF** | R1 / F1 |
-| **Responsável** | Mario Eduardo |
+| **Responsável** | Leonardo Louzada |
 | **Estado** | A |
 
 ## Objetivo
