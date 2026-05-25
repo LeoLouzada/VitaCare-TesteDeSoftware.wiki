@@ -6,7 +6,7 @@
 | **Técnica** | Partição de Equivalência |
 | **Teste referenciado** | T24 — Busca por nome parcial e case-insensitive |
 | **Requisito / MF** | R10 |
-| **Responsável** | Yves Wallace |
+| **Responsável** | Rafael Chagas |
 | **Estado** | A |
 
 ## Objetivo
