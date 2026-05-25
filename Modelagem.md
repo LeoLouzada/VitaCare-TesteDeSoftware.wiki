@@ -2,7 +2,7 @@
 
 Esta página reúne todos os casos de teste modelados para o projeto VitaCare, organizados por técnica de caixa preta. Cada link leva à página individual do caso de teste.
 
-> Para consultar o template e as instruções de preenchimento, acesse a página **[Modelo de Caso de Teste](10-Modelo-de-Caso-de-Teste)**.
+> Para consultar o template e as instruções de preenchimento, acesse a página **[Modelo de Caso de Teste](Modelo-de-Caso-de-Teste)**.
 
 ---
 
