@@ -6,7 +6,7 @@
 | **Técnica** | Partição de Equivalência |
 | **Teste referenciado** | T9 — Rejeição de cadastro de consulta sem médico |
 | **Requisito / MF** | R3 |
-| **Responsável** | Mario Eduardo |
+| **Responsável** | Yves Wallace |
 | **Estado** | A |
 
 ## Objetivo
