@@ -6,7 +6,7 @@
 | **Técnica** | Partição de Equivalência |
 | **Teste referenciado** | T8 — Cadastro bem-sucedido de consulta |
 | **Requisito / MF** | R3 |
-| **Responsável** | Mario Eduardo |
+| **Responsável** | Kaua Evarsito |
 | **Estado** | A |
 
 ## Objetivo
