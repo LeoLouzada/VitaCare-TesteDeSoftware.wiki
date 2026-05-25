@@ -6,7 +6,7 @@
 | **Técnica** | Partição de Equivalência |
 | **Teste referenciado** | T3 — Rejeição de cadastro com dosagem inválida |
 | **Requisito / MF** | R1 / F2 |
-| **Responsável** | Leonardo Louzada |
+| **Responsável** | Mario Eduardo |
 | **Estado** | R |
 
 ## Objetivo
