@@ -6,7 +6,7 @@
 | **Técnica** | Tabela de Decisão |
 | **Teste referenciado** | T17, T18, T19 |
 | **Requisito / MF** | R7 / F15, F16 |
-| **Responsável** | Mario Eduardo |
+| **Responsável** | Leonardo Louzada |
 | **Estado** | A |
 
 ## Objetivo
