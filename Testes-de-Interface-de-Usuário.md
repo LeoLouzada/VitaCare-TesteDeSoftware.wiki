@@ -137,8 +137,6 @@ Resultado esperado: **Remédio excluído!**
  
 ### Suite de Teste — `remedios.robot`
  
-O arquivo completo está disponível em [robot/remedios.robot](robot/remedios.robot).
- 
 ```robot
 *** Settings ***
 Library    SeleniumLibrary    run_on_failure=Nothing
