@@ -503,28 +503,28 @@ Para cada operação:
  
 | CT | Descrição | Data | Executado por | Resultado | Observações |
 |---|---|---|---|---|---|
-| CT01 | Validação campos obrigatórios — medicamento | | | ⬜ Passou / ⬜ Falhou | |
-| CT02 | Validação formato da dosagem | | | ⬜ Passou / ⬜ Falhou | |
-| CT03 | Truncamento de observações | | | ⬜ Passou / ⬜ Falhou | |
-| CT04 | Listagem com registros no banco | | | ⬜ Passou / ⬜ Falhou | |
-| CT05 | Lista atualizada após operação | | | ⬜ Passou / ⬜ Falhou | |
-| CT06 | Validação de data no passado | | | ⬜ Passou / ⬜ Falhou | |
-| CT07 | Status padrão em nova consulta | | | ⬜ Passou / ⬜ Falhou | |
-| CT08 | Formato de data no payload | | | ⬜ Passou / ⬜ Falhou | |
-| CT09 | Cores dos badges de status | | | ⬜ Passou / ⬜ Falhou | |
-| CT10 | Truncamento de anotações na tabela | | | ⬜ Passou / ⬜ Falhou | |
-| CT11 | Formulário de edição preenchido | | | ⬜ Passou / ⬜ Falhou | |
-| CT12 | Persistência da edição no banco | | | ⬜ Passou / ⬜ Falhou | |
-| CT13 | Status atualizado após edição | | | ⬜ Passou / ⬜ Falhou | |
-| CT14 | Validação de data inválida na edição | | | ⬜ Passou / ⬜ Falhou | |
-| CT15 | Confirmação antes de excluir | | | ⬜ Passou / ⬜ Falhou | |
-| CT16 | Mensagem correta ao falhar exclusão | | | ⬜ Passou / ⬜ Falhou | |
-| CT17 | Exclusão da consulta correta por ID | | | ⬜ Passou / ⬜ Falhou | |
-| CT18 | Filtro envia valor correto ao backend | | | ⬜ Passou / ⬜ Falhou | |
-| CT19 | Filtro Todas restaura lista completa | | | ⬜ Passou / ⬜ Falhou | |
-| CT20 | Busca por nome (parcial e case-insensitive) | | | ⬜ Passou / ⬜ Falhou | |
-| CT21 | Lista restaurada ao limpar busca | | | ⬜ Passou / ⬜ Falhou | |
-| CT22 | Mensagem de sucesso após CRUD | | | ⬜ Passou / ⬜ Falhou | |
-| CT23 | Mensagem descritiva em falha | | | ⬜ Passou / ⬜ Falhou | |
-| CT24 | Dados persistem após reinicialização | | | ⬜ Passou / ⬜ Falhou | |
-| CT25 | API retorna 400, nunca 500 | | | ⬜ Passou / ⬜ Falhou | |
+| CT01 | Validação campos obrigatórios — medicamento | 26/05/2026 | Leonardo Louzada | ✅ Passou | Validação frontend e API funcionando corretamente |
+| CT02 | Validação formato da dosagem | 26/05/2026 | Leonardo Louzada | ❌ Falhou | Sistema aceita texto puro sem unidade — defeito MF02 confirmado |
+| CT03 | Truncamento de observações | 26/05/2026 | Leonardo Louzada | ❌ Falhou | 501 chars aceitos com truncamento silencioso — defeito MF03 confirmado |
+| CT04 | Listagem com registros no banco | 26/05/2026 | Mario Eduardo | ✅ Passou | Lista carregada em 87ms, HTTP 200 com array correto |
+| CT05 | Lista atualizada após operação | 26/05/2026 | Mario Eduardo | ✅ Passou | Lista recarrega automaticamente após cadastro e edição |
+| CT06 | Validação de data no passado | 26/05/2026 | Mario Eduardo | ❌ Falhou | Nenhum aviso exibido para datas passadas — defeito MF06 confirmado |
+| CT07 | Status padrão em nova consulta | 26/05/2026 | Mario Eduardo | ✅ Passou | Campo status inicializado com "AGENDADA" por padrão |
+| CT08 | Formato de data no payload | 26/05/2026 | Yves Wallace | ✅ Passou | Data enviada no formato yyyy-MM-dd conforme esperado |
+| CT09 | Cores dos badges de status | 26/05/2026 | Yves Wallace | ✅ Passou | Classes CSS corretas para os três status |
+| CT10 | Truncamento de anotações na tabela | 26/05/2026 | Yves Wallace | ✅ Passou | Texto truncado com "..." e tooltip com conteúdo completo |
+| CT11 | Formulário de edição preenchido | 26/05/2026 | Yves Wallace | ✅ Passou | Campos carregados corretamente via MAT_DIALOG_DATA |
+| CT12 | Persistência da edição no banco | 26/05/2026 | Yves Wallace | ✅ Passou | PUT retornou HTTP 200 e dado persistido após F5 |
+| CT13 | Status atualizado após edição | 26/05/2026 | Rafael Chagas | ✅ Passou | Badge atualizado imediatamente sem recarregar a página |
+| CT14 | Validação de data inválida na edição | 26/05/2026 | Rafael Chagas | ✅ Passou | Campo data vazio bloqueia o botão Salvar |
+| CT15 | Confirmação antes de excluir | 26/05/2026 | Rafael Chagas | ✅ Passou | confirm() exibido antes de qualquer exclusão |
+| CT16 | Feedback correto ao falhar exclusão | 26/05/2026 | Rafael Chagas | ✅ Passou | Mensagem "Erro ao excluir" exibida com backend fora |
+| CT17 | Exclusão da consulta correta por ID | 26/05/2026 | Rafael Chagas | ✅ Passou | DELETE enviado com ID correto confirmado no DevTools |
+| CT18 | Filtro envia valor correto ao backend | 26/05/2026 | Kaua Evaristo | ✅ Passou | Parâmetro status=AGENDADA em maiúsculas na URL |
+| CT19 | Filtro "Todas" restaura lista | 26/05/2026 | Kaua Evaristo | ✅ Passou | Requisição sem parâmetro status ao selecionar "Todas" |
+| CT20 | Busca retorna resultados corretos | 26/05/2026 | Kaua Evaristo | ✅ Passou | Busca parcial e case-insensitive funcionando |
+| CT21 | Lista restaurada ao limpar busca | 26/05/2026 | Kaua Evaristo | ✅ Passou | Método carregar() chamado ao esvaziar campo |
+| CT22 | Mensagem de sucesso após CRUD | 26/05/2026 | Kaua Evaristo | ✅ Passou | Snackbar exibido em todas as operações com duração de 3s |
+| CT23 | Mensagem descritiva em falha | 26/05/2026 | Leonardo Louzada | ✅ Passou | Mensagens específicas por operação exibidas corretamente |
+| CT24 | Dados persistem após reinicialização | 26/05/2026 | Leonardo Louzada | ✅ Passou | Arquivo vitacare-db.mv.db manteve dados após reinício |
+| CT25 | API retorna 400 para payload inválido | 26/05/2026 | Leonardo Louzada | ✅ Passou | Nenhum HTTP 500 retornado, sem stack trace exposto |
